@@ -1,0 +1,1 @@
+Started by doing subnetting and created the following table:
